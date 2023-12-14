@@ -1,5 +1,4 @@
 Welcome to the 2023 Graduation Project wiki!
-# ✨ 2023 graduation Project ✨
 ### Gachon university AI&amp;software department 2023 graduation project _ Bard prompt engineering <br><br>
 
 ### 🚀 Goal
